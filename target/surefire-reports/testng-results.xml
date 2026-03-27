@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Browser Luanched Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Infinite Site was opened Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Hoverover on Industries is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Services Hoverover is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Testcase4 passed with Assertion]]>
+    </line>
+    <line>
+      <![CDATA[Browser Luanched Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Infinite Site was opened Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Hoverover on Industries is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Services Hoverover is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Solutions Hoverover is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[AboutUs Hoverover is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Career click is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[ContactUs click is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[LogoIcon click is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[pagination click is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[PreviousArrow click is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[NextArrow click is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[IndustryFocus HoverOver is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Right arrow click is Successful]]>
+    </line>
+    <line>
+      <![CDATA[Left arrow click is Successful]]>
+    </line>
+    <line>
+      <![CDATA[Testcase1 passed with Assertion]]>
+    </line>
+    <line>
+      <![CDATA[Browser Luanched Successful]]>
+    </line>
+    <line>
+      <![CDATA[Infinite Site was opened Successful]]>
+    </line>
+    <line>
+      <![CDATA[ContactUs click is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Fetching the values from Excel sheet is Successful]]>
+    </line>
+    <line>
+      <![CDATA[Testcase3 passed with Assertion]]>
+    </line>
+    <line>
+      <![CDATA[Browser Luanched Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Infinite Site was opened Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Career click is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Current Openings click is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Testimonials right click is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Testimonials left click is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Submit Your resume click is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Testcase2 passed with Assertion]]>
+    </line>
+    <line>
+      <![CDATA[Browser Luanched Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Infinite Site was opened Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Hoverover on Industries is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Services Hoverover is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Solutions Hoverover is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[AboutUs Hoverover is Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Testcase5 passed with Assertion]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-03-27T17:48:06 IST" name="Suite" finished-at="2026-03-27T17:50:48 IST" duration-ms="162633">
+    <groups>
+    </groups>
+    <test started-at="2026-03-27T17:48:06 IST" name="Test" finished-at="2026-03-27T17:50:48 IST" duration-ms="162633">
+      <class name="package1.InfiniteProgram.TC_4IndustriesHoverOverCheck">
+        <test-method is-config="true" signature="browserLaunch(java.lang.String)[pri:0, instance:package1.InfiniteProgram.TC_4IndustriesHoverOverCheck@f5ac9e4]" started-at="2026-03-27T17:48:06 IST" name="browserLaunch" finished-at="2026-03-27T17:48:19 IST" duration-ms="13863" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserLaunch -->
+        <test-method signature="launch()[pri:0, instance:package1.InfiniteProgram.TC_4IndustriesHoverOverCheck@f5ac9e4]" started-at="2026-03-27T17:48:19 IST" name="launch" finished-at="2026-03-27T17:48:23 IST" duration-ms="3839" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser Luanched Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Infinite Site was opened Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Hoverover on Industries is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Services Hoverover is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Testcase4 passed with Assertion]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:package1.InfiniteProgram.TC_4IndustriesHoverOverCheck@f5ac9e4]" started-at="2026-03-27T17:48:24 IST" name="closeBrowser" finished-at="2026-03-27T17:48:24 IST" duration-ms="261" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- package1.InfiniteProgram.TC_4IndustriesHoverOverCheck -->
+      <class name="package1.InfiniteProgram.TC_2CheckingTheCareerPageBehaviour">
+        <test-method is-config="true" signature="browserLaunch(java.lang.String)[pri:0, instance:package1.InfiniteProgram.TC_2CheckingTheCareerPageBehaviour@16293aa2]" started-at="2026-03-27T17:50:00 IST" name="browserLaunch" finished-at="2026-03-27T17:50:07 IST" duration-ms="6728" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserLaunch -->
+        <test-method signature="launch()[pri:0, instance:package1.InfiniteProgram.TC_2CheckingTheCareerPageBehaviour@16293aa2]" started-at="2026-03-27T17:50:07 IST" name="launch" finished-at="2026-03-27T17:50:38 IST" duration-ms="30627" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser Luanched Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Infinite Site was opened Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Career click is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Current Openings click is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Testimonials right click is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Testimonials left click is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Submit Your resume click is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Testcase2 passed with Assertion]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:package1.InfiniteProgram.TC_2CheckingTheCareerPageBehaviour@16293aa2]" started-at="2026-03-27T17:50:38 IST" name="closeBrowser" finished-at="2026-03-27T17:50:38 IST" duration-ms="327" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- package1.InfiniteProgram.TC_2CheckingTheCareerPageBehaviour -->
+      <class name="package1.InfiniteProgram.TC_5AboutUsHoverOvercheck">
+        <test-method is-config="true" signature="browserLaunch(java.lang.String)[pri:0, instance:package1.InfiniteProgram.TC_5AboutUsHoverOvercheck@5158b42f]" started-at="2026-03-27T17:50:38 IST" name="browserLaunch" finished-at="2026-03-27T17:50:45 IST" duration-ms="6212" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserLaunch -->
+        <test-method signature="launch()[pri:0, instance:package1.InfiniteProgram.TC_5AboutUsHoverOvercheck@5158b42f]" started-at="2026-03-27T17:50:45 IST" name="launch" finished-at="2026-03-27T17:50:48 IST" duration-ms="3101" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser Luanched Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Infinite Site was opened Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Hoverover on Industries is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Services Hoverover is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Solutions Hoverover is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[AboutUs Hoverover is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Testcase5 passed with Assertion]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:package1.InfiniteProgram.TC_5AboutUsHoverOvercheck@5158b42f]" started-at="2026-03-27T17:50:48 IST" name="closeBrowser" finished-at="2026-03-27T17:50:48 IST" duration-ms="173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- package1.InfiniteProgram.TC_5AboutUsHoverOvercheck -->
+      <class name="package1.InfiniteProgram.TC_1HomePageCheck">
+        <test-method is-config="true" signature="browserLaunch(java.lang.String)[pri:0, instance:package1.InfiniteProgram.TC_1HomePageCheck@222545dc]" started-at="2026-03-27T17:48:24 IST" name="browserLaunch" finished-at="2026-03-27T17:48:34 IST" duration-ms="9792" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserLaunch -->
+        <test-method signature="launch()[pri:0, instance:package1.InfiniteProgram.TC_1HomePageCheck@222545dc]" started-at="2026-03-27T17:48:34 IST" name="launch" finished-at="2026-03-27T17:49:43 IST" duration-ms="69182" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser Luanched Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Infinite Site was opened Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Hoverover on Industries is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Services Hoverover is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Solutions Hoverover is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[AboutUs Hoverover is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Career click is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[ContactUs click is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[LogoIcon click is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[pagination click is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[PreviousArrow click is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[NextArrow click is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[IndustryFocus HoverOver is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Right arrow click is Successful]]>
+            </line>
+            <line>
+              <![CDATA[Left arrow click is Successful]]>
+            </line>
+            <line>
+              <![CDATA[Testcase1 passed with Assertion]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:package1.InfiniteProgram.TC_1HomePageCheck@222545dc]" started-at="2026-03-27T17:49:44 IST" name="closeBrowser" finished-at="2026-03-27T17:49:44 IST" duration-ms="295" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- package1.InfiniteProgram.TC_1HomePageCheck -->
+      <class name="package1.InfiniteProgram.TC_3FillingTheContactUsForm">
+        <test-method is-config="true" signature="browserLaunch(java.lang.String)[pri:0, instance:package1.InfiniteProgram.TC_3FillingTheContactUsForm@5c5eefef]" started-at="2026-03-27T17:49:44 IST" name="browserLaunch" finished-at="2026-03-27T17:49:54 IST" duration-ms="10641" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserLaunch -->
+        <test-method signature="launch()[pri:0, instance:package1.InfiniteProgram.TC_3FillingTheContactUsForm@5c5eefef]" started-at="2026-03-27T17:49:54 IST" name="launch" finished-at="2026-03-27T17:50:00 IST" duration-ms="5652" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser Luanched Successful]]>
+            </line>
+            <line>
+              <![CDATA[Infinite Site was opened Successful]]>
+            </line>
+            <line>
+              <![CDATA[ContactUs click is Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Fetching the values from Excel sheet is Successful]]>
+            </line>
+            <line>
+              <![CDATA[Testcase3 passed with Assertion]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:package1.InfiniteProgram.TC_3FillingTheContactUsForm@5c5eefef]" started-at="2026-03-27T17:50:00 IST" name="closeBrowser" finished-at="2026-03-27T17:50:00 IST" duration-ms="208" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- package1.InfiniteProgram.TC_3FillingTheContactUsForm -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
