@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  <parameter name="Browsers" value="Chrome"></parameter>
+    <classes>
+      <class name="package1.InfiniteProgram.TC_4IndustriesHoverOverCheck"/>
+      <class name="package1.InfiniteProgram.TC_1HomePageCheck"/>
+      <class name="package1.InfiniteProgram.TC_3FillingTheContactUsForm"/>
+      <class name="package1.InfiniteProgram.TC_2CheckingTheCareerPageBehaviour"/>
+      <class name="package1.InfiniteProgram.TC_5AboutUsHoverOvercheck"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
